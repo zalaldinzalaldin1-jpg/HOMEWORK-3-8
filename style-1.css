@@ -1,0 +1,109 @@
+ * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(29, 29, 29);
+}
+#result{
+    color: rgb(242, 240, 237);
+}
+.calculator-box {
+    margin: 100px auto;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 30px;
+    width: 450px;
+    height: 520px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(21, 21, 21);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+input {
+    width: 245px;
+    height: 70px;
+    border: none;
+    outline: none;
+    background-color: rgb(50, 50, 50);
+    color: white;
+    border-radius: 50px;
+    font-size: 30px;
+    padding: 10px;
+    font-weight: bolder;
+    text-align: end;
+}
+
+
+button {
+    width: 70px;
+    height: 70px;
+    padding: 10px 15px;
+    border: none;
+    margin: 5px;
+    border-radius: 50px;
+    background-color: rgb(50, 50, 50);
+    color: white;
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: gray;
+}
+
+.bBolish {
+    background-color: rgb(255, 145, 0);
+}
+
+.bBolish:hover {
+    background-color: rgb(245, 101, 6);   
+}
+
+.bKopaytiru {
+    background-color: rgb(255, 145, 0);
+}
+
+.bKopaytiru:hover {
+    background-color: rgb(245, 101, 6);
+}
+
+.bMinus {
+    background-color: rgb(255, 145, 0);
+}
+
+.bMinus:hover {
+    background-color: rgb(245, 101, 6);
+}
+
+.bPlus {
+    background-color: rgb(255, 145, 0);
+}
+
+.bPlus:hover {
+    background-color: rgb(245, 101, 6);
+}
+
+.bNatija {
+    background-color: rgb(255, 145, 0);
+}
+.bNatija:hover {
+    background-color: rgb(245, 101, 6);
+}
+
+.bAC {
+    background-color: rgb(255, 145, 0);;
+}
+
+.bAC:hover {
+    background-color: rgb(245, 101, 6);
+}
+button:active {
+    transform: scale(0.95);
+}
